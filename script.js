@@ -146,7 +146,7 @@ function updateCountdown() {
         document.getElementById('minutes').innerText = "00";
         document.getElementById('seconds').innerText = "00";
         const cs = document.getElementById('comingSoon');
-        if (cs) cs.textContent = "HARI-H TELAH TIBA";
+        if (cs) cs.textContent = "IT'S ENDED👏👏 THANKS FOR YOUR ATTENTION";
         clearInterval(countdownTimer);
         return;
     }
